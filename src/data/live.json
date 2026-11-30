@@ -1,7 +1,7 @@
 {
- "generatedAt": "2026-11-29T14:19:28.876Z",
+ "generatedAt": "2026-11-30T17:00:02.129Z",
  "contributions": {
-  "total": 4925,
+  "total": 4949,
   "days": [
    {
     "date": "2025-11-30",
@@ -1825,14 +1825,19 @@
    },
    {
     "date": "2026-11-29",
-    "level": 0,
-    "count": 0
+    "level": 1,
+    "count": 22
+   },
+   {
+    "date": "2026-11-30",
+    "level": 1,
+    "count": 2
    }
   ]
  },
  "steam": {
   "name": "blazer",
-  "avatar": "https://avatars.fastly.steamstatic.com/15177e332701881a1d95d5153bab65f11ee82350_full.jpg",
+  "avatar": "https://avatars.akamai.steamstatic.com/15177e332701881a1d95d5153bab65f11ee82350_full.jpg",
   "level": 26,
   "counts": {
    "Badges": 14,
@@ -1849,12 +1854,19 @@
    "hours": 29,
    "url": "https://steamcommunity.com/app/319630"
   },
-  "fetchedAt": "2026-11-29T14:19:13.450Z"
+  "fetchedAt": "2026-11-30T16:59:45.354Z"
  },
  "youtube": {
   "channelId": "UC92jmFxND8iRU_t5I_ULbEQ",
   "name": "B1az3r",
   "videos": [
+   {
+    "id": "BMW3tnR2usk",
+    "title": "Rain #weather",
+    "published": "2026-11-30T02:43:29+00:00",
+    "thumb": "https://i.ytimg.com/vi/BMW3tnR2usk/hqdefault.jpg",
+    "url": "https://www.youtube.com/watch?v=BMW3tnR2usk"
+   },
    {
     "id": "vDmWSBCpYoM",
     "title": "Mili | in hell we live: lament ￼",
@@ -1952,13 +1964,6 @@
     "published": "2026-11-03T05:58:51+00:00",
     "thumb": "https://i.ytimg.com/vi/ev1mLL-aE9s/hqdefault.jpg",
     "url": "https://www.youtube.com/watch?v=ev1mLL-aE9s"
-   },
-   {
-    "id": "cS4c0HVIT-k",
-    "title": "vivify-log help",
-    "published": "2026-11-03T04:14:49+00:00",
-    "thumb": "https://i.ytimg.com/vi/cS4c0HVIT-k/hqdefault.jpg",
-    "url": "https://www.youtube.com/watch?v=cS4c0HVIT-k"
    }
   ]
  },
@@ -2725,13 +2730,13 @@
   }
  ],
  "activity": {
-  "since": "2025-11-29",
-  "fetchedAt": "2026-11-29T14:19:13.209Z",
-  "commits": 3725,
+  "since": "2025-11-30",
+  "fetchedAt": "2026-11-30T16:59:45.091Z",
+  "commits": 3746,
   "pullsOpened": 824,
   "pullsMerged": 803,
   "issuesOpened": 17,
   "reviews": 1,
-  "reposCreated": 70
+  "reposCreated": 73
  }
 }

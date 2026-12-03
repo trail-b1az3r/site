@@ -1,7 +1,7 @@
 {
- "generatedAt": "2026-12-01T23:56:48.687Z",
+ "generatedAt": "2026-12-03T05:07:54.019Z",
  "contributions": {
-  "total": 4964,
+  "total": 4985,
   "days": [
    {
     "date": "2025-11-30",
@@ -1836,7 +1836,17 @@
    {
     "date": "2026-12-01",
     "level": 1,
-    "count": 6
+    "count": 15
+   },
+   {
+    "date": "2026-12-02",
+    "level": 1,
+    "count": 11
+   },
+   {
+    "date": "2026-12-03",
+    "level": 1,
+    "count": 1
    }
   ]
  },
@@ -1859,7 +1869,7 @@
    "hours": 29,
    "url": "https://steamcommunity.com/app/319630"
   },
-  "fetchedAt": "2026-12-01T23:56:33.428Z"
+  "fetchedAt": "2026-12-03T05:07:38.459Z"
  },
  "youtube": {
   "channelId": "UC92jmFxND8iRU_t5I_ULbEQ",
@@ -1973,6 +1983,14 @@
   ]
  },
  "releases": [
+  {
+   "tag_name": "v0.73.1",
+   "published_at": "2026-12-02T14:58:41Z",
+   "html_url": "https://github.com/trail-b1az3r/HyperNix-pip/releases/tag/v0.73.1",
+   "prerelease": false,
+   "draft": false,
+   "body": "## Changelog\n![PyPI - Downloads](https://img.shields.io/pypi/dm/hypernix)\n![PyPI - Version](https://img.shields.io/pypi/v/hypernix)\n\nCommits since the last stable release (`v0.73.0`):\n\n- FlashLegacy emulator: half conversion without _Float16 (5d1d704c)\n- Studio: decode through llama_batch_ext, as llama.cpp now asks (abbd776a)\n- Benchie: lockfile in the format the CI's Bun reads (47447a03)\n- pytest: name a stuck test instead of hanging for six hours (fe5ac4e7)\n- 0.73.1: regenerate docs data (6194c117)\n- 0.73.1: the iOS runner off the deprecated batch API; version and release notes (43e0bd28)\n- chore: refresh generated docs data and release summaries (0ef31405)\n- llama.cpp fork: hnx0xv2, and the architectures without the quant types (0459264a)\n- Fix the merged runtime and optimizer additions; stop tracking build-selftest (2cb27902)\n- 0.73.1.dev2: part two's changelog, docs and version (e74fc07e)\n- llama.cpp fork: the hnx0xv3 and hnx0xv3-2 architectures (0e80f57d)\n- upated llamacpp commit ID to current to fix issues when modding the kernal (96bbc895)\n- HyperNix0xV3-2: looped blocks, layer skipping, a tool-calling layer (24cd305a)\n- Benchie: fetch through the safeurl guard, like every other fetch (7136d4c0)\n- Simmer: train on less GPU or less memory, without an out-of-memory error (be94506d)\n- launch-script: a key entry the shell cannot mangle, no waiting on systemd, ls, and steps after -1 (947cd58b)\n- 0.73.1.dev1: FlashLegacy and Benchie docs, changelog, version; restore wiki links (65e87a9d)\n- Benchie: send memory items' conversations, read unit references, key the cache by endpoint (daba6b92)\n- Benchie: screen fixes found by driving it, CI job, packaging, release sync (d7efa72f)\n- Benchie: the OpenTUI screen (36353bf6)\n- Benchie: bridge, command line, tests (24ff7b8f)\n- "
+  },
   {
    "tag_name": "v0.73.0",
    "published_at": "2026-11-20T17:24:57Z",
@@ -2735,11 +2753,11 @@
   }
  ],
  "activity": {
-  "since": "2025-12-01",
-  "fetchedAt": "2026-12-01T23:56:33.038Z",
-  "commits": 3758,
-  "pullsOpened": 826,
-  "pullsMerged": 805,
+  "since": "2025-12-03",
+  "fetchedAt": "2026-12-03T05:07:38.187Z",
+  "commits": 3769,
+  "pullsOpened": 835,
+  "pullsMerged": 814,
   "issuesOpened": 17,
   "reviews": 1,
   "reposCreated": 74

@@ -1,43 +1,8 @@
 {
- "generatedAt": "2026-12-05T14:26:22.017Z",
+ "generatedAt": "2026-12-06T14:28:27.954Z",
  "contributions": {
   "total": 4995,
   "days": [
-   {
-    "date": "2025-11-30",
-    "level": 0,
-    "count": 0
-   },
-   {
-    "date": "2025-12-01",
-    "level": 0,
-    "count": 0
-   },
-   {
-    "date": "2025-12-02",
-    "level": 0,
-    "count": 0
-   },
-   {
-    "date": "2025-12-03",
-    "level": 0,
-    "count": 0
-   },
-   {
-    "date": "2025-12-04",
-    "level": 0,
-    "count": 0
-   },
-   {
-    "date": "2025-12-05",
-    "level": 0,
-    "count": 0
-   },
-   {
-    "date": "2025-12-06",
-    "level": 0,
-    "count": 0
-   },
    {
     "date": "2025-12-07",
     "level": 0,
@@ -1857,12 +1822,17 @@
     "date": "2026-12-05",
     "level": 0,
     "count": 0
+   },
+   {
+    "date": "2026-12-06",
+    "level": 0,
+    "count": 0
    }
   ]
  },
  "steam": {
   "name": "blazer",
-  "avatar": "https://avatars.fastly.steamstatic.com/15177e332701881a1d95d5153bab65f11ee82350_full.jpg",
+  "avatar": "https://avatars.akamai.steamstatic.com/15177e332701881a1d95d5153bab65f11ee82350_full.jpg",
   "level": 26,
   "counts": {
    "Badges": 14,
@@ -1879,7 +1849,7 @@
    "hours": 29,
    "url": "https://steamcommunity.com/app/319630"
   },
-  "fetchedAt": "2026-12-05T14:26:07.130Z"
+  "fetchedAt": "2026-12-06T14:28:12.381Z"
  },
  "youtube": {
   "channelId": "UC92jmFxND8iRU_t5I_ULbEQ",
@@ -2763,8 +2733,8 @@
   }
  ],
  "activity": {
-  "since": "2025-12-05",
-  "fetchedAt": "2026-12-05T14:26:06.745Z",
+  "since": "2025-12-06",
+  "fetchedAt": "2026-12-06T14:28:12.102Z",
   "commits": 3773,
   "pullsOpened": 840,
   "pullsMerged": 816,

@@ -1,7 +1,7 @@
 {
- "generatedAt": "2026-12-09T19:01:48.478Z",
+ "generatedAt": "2026-12-10T20:57:07.607Z",
  "contributions": {
-  "total": 5661,
+  "total": 5682,
   "days": [
    {
     "date": "2025-12-07",
@@ -255,8 +255,8 @@
    },
    {
     "date": "2026-01-26",
-    "level": 1,
-    "count": 1
+    "level": 0,
+    "count": 0
    },
    {
     "date": "2026-01-27",
@@ -276,7 +276,7 @@
    {
     "date": "2026-01-30",
     "level": 1,
-    "count": 4
+    "count": 3
    },
    {
     "date": "2026-01-31",
@@ -331,7 +331,7 @@
    {
     "date": "2026-02-10",
     "level": 1,
-    "count": 7
+    "count": 6
    },
    {
     "date": "2026-02-11",
@@ -1841,13 +1841,18 @@
    {
     "date": "2026-12-09",
     "level": 1,
-    "count": 8
+    "count": 27
+   },
+   {
+    "date": "2026-12-10",
+    "level": 1,
+    "count": 5
    }
   ]
  },
  "steam": {
   "name": "blazer",
-  "avatar": "https://avatars.fastly.steamstatic.com/15177e332701881a1d95d5153bab65f11ee82350_full.jpg",
+  "avatar": "https://avatars.akamai.steamstatic.com/15177e332701881a1d95d5153bab65f11ee82350_full.jpg",
   "level": 26,
   "counts": {
    "Badges": 14,
@@ -1864,7 +1869,7 @@
    "hours": 29,
    "url": "https://steamcommunity.com/app/319630"
   },
-  "fetchedAt": "2026-12-09T19:01:30.618Z"
+  "fetchedAt": "2026-12-10T20:56:51.830Z"
  },
  "youtube": {
   "channelId": "UC92jmFxND8iRU_t5I_ULbEQ",
@@ -1978,6 +1983,14 @@
   ]
  },
  "releases": [
+  {
+   "tag_name": "v0.73.2",
+   "published_at": "2026-12-10T02:09:50Z",
+   "html_url": "https://github.com/trail-b1az3r/HyperNix-pip/releases/tag/v0.73.2",
+   "prerelease": false,
+   "draft": false,
+   "body": "## Changelog\n![PyPI - Downloads](https://img.shields.io/pypi/dm/hypernix)\n![PyPI - Version](https://img.shields.io/pypi/v/hypernix)\n\nCommits since the last stable release (`v0.73.1`):\n\n- hypernix 0.73.2: changelog, version, and the last fixes before release (e12b11e4)\n- llama.cpp b13056 -> b13132 (756aea70) (071fc0bc)\n- tvtop-max: an ETA measured from the steps; power and its cost (59b60201)\n- Docs: the pages live in wiki/ again; the Pages site follows (1ff24592)\n- Strife: brewed HyperNix0xV4 and V4-MoE folders run as they are (c2e2cff3)\n- chore: refresh generated docs data and release summaries (0e0b482a)\n- Docs: layer diagrams for HyperNix0xV3-3, V4 and V4-MoE (dd1dbfd5)\n- Docs: the Lab's tools, Messages API and split view; parity 99.3 (71432590)\n- Lab: split chat view (5df440c6)\n- Lab: Anthropic's Messages API on the local API server (104964ca)\n- Lab: tool calls in the terminal app, and drawn where they happened (51a2b913)\n- Lab: show tool calls in the desktop app and ask before running them (d70cec0c)\n- chore: update JSON stats (scheduled) (5b4b4329)\n- Fix the llama.cpp fork build on the pinned b13056; one pin everywhere; Lab MCP tools (core) (68775931)\n- chore: refresh generated docs data and release summaries (6eea4958)\n- hnxlab-tui: HyperNix Lab in a terminal, laid out after opencode's TUI; docs and parity (a2175023)\n- Lab: the bridge signal is labEvent, not event (it hid QObject::event); chat.truncate (b51b5e9c)\n- Lab UI: draft model, remembered model settings, Strife, duplicate, preset files, JIT lifetime (32c5ebf0)\n- Lab: LM Studio features in the core, Strife as an engine, the replica recon (f08d0011)\n- llama.cpp fork: hnx0xv4 (V4 / V4-MoE), and the patcher upgrades an older patch (17ed864d)\n- HyperNix0xV4 as GGUF (hnx0xv4) and on Strife (8b610e01)\n- Docs: Hy"
+  },
   {
    "tag_name": "v0.73.1",
    "published_at": "2026-12-02T14:58:41Z",
@@ -2748,13 +2761,13 @@
   }
  ],
  "activity": {
-  "since": "2025-12-09",
-  "fetchedAt": "2026-12-09T19:01:30.313Z",
-  "commits": 4051,
-  "pullsOpened": 853,
-  "pullsMerged": 828,
+  "since": "2025-12-10",
+  "fetchedAt": "2026-12-10T20:56:51.396Z",
+  "commits": 4064,
+  "pullsOpened": 861,
+  "pullsMerged": 836,
   "issuesOpened": 19,
   "reviews": 1,
-  "reposCreated": 76
+  "reposCreated": 79
  }
 }

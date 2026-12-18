@@ -1,7 +1,7 @@
 {
- "generatedAt": "2026-12-17T11:44:05.026Z",
+ "generatedAt": "2026-12-18T11:24:42.657Z",
  "contributions": {
-  "total": 5880,
+  "total": 5885,
   "days": [
    {
     "date": "2025-12-14",
@@ -376,7 +376,7 @@
    {
     "date": "2026-02-26",
     "level": 1,
-    "count": 11
+    "count": 10
    },
    {
     "date": "2026-02-27",
@@ -1846,13 +1846,18 @@
    {
     "date": "2026-12-17",
     "level": 1,
-    "count": 1
+    "count": 7
+   },
+   {
+    "date": "2026-12-18",
+    "level": 0,
+    "count": 0
    }
   ]
  },
  "steam": {
   "name": "blazer",
-  "avatar": "https://avatars.fastly.steamstatic.com/15177e332701881a1d95d5153bab65f11ee82350_full.jpg",
+  "avatar": "https://avatars.akamai.steamstatic.com/15177e332701881a1d95d5153bab65f11ee82350_full.jpg",
   "level": 26,
   "counts": {
    "Badges": 15,
@@ -1869,12 +1874,33 @@
    "hours": 29,
    "url": "https://steamcommunity.com/app/319630"
   },
-  "fetchedAt": "2026-12-17T11:43:49.715Z"
+  "fetchedAt": "2026-12-18T11:24:26.329Z"
  },
  "youtube": {
   "channelId": "UC92jmFxND8iRU_t5I_ULbEQ",
   "name": "B1az3r",
   "videos": [
+   {
+    "id": "S--Ow6zVSZA",
+    "title": "YOU - beat saber quest  #beatsaber #music",
+    "published": "2026-12-18T01:20:12+00:00",
+    "thumb": "https://i.ytimg.com/vi/S--Ow6zVSZA/hqdefault.jpg",
+    "url": "https://www.youtube.com/watch?v=S--Ow6zVSZA"
+   },
+   {
+    "id": "GpsA5CD0D00",
+    "title": "pushing my limit!  |Compute It With Some Devilish Alcoholic Steampunk Engines by #camellia",
+    "published": "2026-12-18T00:36:26+00:00",
+    "thumb": "https://i.ytimg.com/vi/GpsA5CD0D00/hqdefault.jpg",
+    "url": "https://www.youtube.com/watch?v=GpsA5CD0D00"
+   },
+   {
+    "id": "Vd13tvbpLVM",
+    "title": "Ado   Usseewa | BEST TECH MAP I HAVE PLAYED | beatleader 9.95 difficultly",
+    "published": "2026-12-18T00:30:31+00:00",
+    "thumb": "https://i.ytimg.com/vi/Vd13tvbpLVM/hqdefault.jpg",
+    "url": "https://www.youtube.com/watch?v=Vd13tvbpLVM"
+   },
    {
     "id": "rDvvDvKQW-A",
     "title": "YOU - on quest this is stunning",
@@ -1958,27 +1984,6 @@
     "published": "2026-11-09T07:42:18+00:00",
     "thumb": "https://i.ytimg.com/vi/GxqiT4GkGsk/hqdefault.jpg",
     "url": "https://www.youtube.com/watch?v=GxqiT4GkGsk"
-   },
-   {
-    "id": "rcedlqq4sR8",
-    "title": "Show by ado in #beatsaber",
-    "published": "2026-11-09T06:17:15+00:00",
-    "thumb": "https://i.ytimg.com/vi/rcedlqq4sR8/hqdefault.jpg",
-    "url": "https://www.youtube.com/watch?v=rcedlqq4sR8"
-   },
-   {
-    "id": "u-AJatR6meA",
-    "title": "show by Ado  in #beatsaber",
-    "published": "2026-11-09T05:48:47+00:00",
-    "thumb": "https://i.ytimg.com/vi/u-AJatR6meA/hqdefault.jpg",
-    "url": "https://www.youtube.com/watch?v=u-AJatR6meA"
-   },
-   {
-    "id": "7ERySV_hpVg",
-    "title": "Love Letter by YOASOBI in #beatsaber",
-    "published": "2026-11-08T05:03:08+00:00",
-    "thumb": "https://i.ytimg.com/vi/7ERySV_hpVg/hqdefault.jpg",
-    "url": "https://www.youtube.com/watch?v=7ERySV_hpVg"
    }
   ]
  },
@@ -2761,11 +2766,11 @@
   }
  ],
  "activity": {
-  "since": "2025-12-17",
-  "fetchedAt": "2026-12-17T11:43:49.400Z",
-  "commits": 4231,
-  "pullsOpened": 877,
-  "pullsMerged": 852,
+  "since": "2025-12-18",
+  "fetchedAt": "2026-12-18T11:24:26.030Z",
+  "commits": 4232,
+  "pullsOpened": 878,
+  "pullsMerged": 853,
   "issuesOpened": 21,
   "reviews": 1,
   "reposCreated": 79

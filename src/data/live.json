@@ -1,7 +1,7 @@
 {
- "generatedAt": "2026-12-18T11:24:42.657Z",
+ "generatedAt": "2026-12-19T10:49:39.274Z",
  "contributions": {
-  "total": 5885,
+  "total": 5901,
   "days": [
    {
     "date": "2025-12-14",
@@ -391,7 +391,7 @@
    {
     "date": "2026-03-01",
     "level": 1,
-    "count": 10
+    "count": 9
    },
    {
     "date": "2026-03-02",
@@ -411,7 +411,7 @@
    {
     "date": "2026-03-05",
     "level": 1,
-    "count": 49
+    "count": 48
    },
    {
     "date": "2026-03-06",
@@ -1850,14 +1850,19 @@
    },
    {
     "date": "2026-12-18",
-    "level": 0,
-    "count": 0
+    "level": 1,
+    "count": 6
+   },
+   {
+    "date": "2026-12-19",
+    "level": 1,
+    "count": 12
    }
   ]
  },
  "steam": {
   "name": "blazer",
-  "avatar": "https://avatars.akamai.steamstatic.com/15177e332701881a1d95d5153bab65f11ee82350_full.jpg",
+  "avatar": "https://avatars.fastly.steamstatic.com/15177e332701881a1d95d5153bab65f11ee82350_full.jpg",
   "level": 26,
   "counts": {
    "Badges": 15,
@@ -1874,7 +1879,7 @@
    "hours": 29,
    "url": "https://steamcommunity.com/app/319630"
   },
-  "fetchedAt": "2026-12-18T11:24:26.329Z"
+  "fetchedAt": "2026-12-19T10:49:24.010Z"
  },
  "youtube": {
   "channelId": "UC92jmFxND8iRU_t5I_ULbEQ",
@@ -1988,6 +1993,14 @@
   ]
  },
  "releases": [
+  {
+   "tag_name": "v0.73.3",
+   "published_at": "2026-12-19T04:28:56Z",
+   "html_url": "https://github.com/trail-b1az3r/HyperNix-pip/releases/tag/v0.73.3",
+   "prerelease": false,
+   "draft": false,
+   "body": "## Changelog\n![PyPI - Downloads](https://img.shields.io/pypi/dm/hypernix)\n![PyPI - Version](https://img.shields.io/pypi/v/hypernix)\n\nCommits since the last stable release (`v0.73.2`):\n\n- 0.73.3 changelog: the runner GPU and build.sh --cuda fixes (fd2907e3)\n- build.sh --cuda: link and load an older toolkit from its own folder (8ed31390)\n- patch_llamacpp: keep the HyperNix model files out of llama.cpp's unity batches (3743dfaf)\n- runner: refuse a GPU backend on a CPU-only llama.cpp; build.sh --cuda (e8779725)\n- chore: refresh generated docs data and release summaries (b3bc7d4b)\n- 0.73.3: prepare the release (version, changelog, BROKEN.md) (7b146fe7)\n- chore: update JSON stats (scheduled) (912a13f3)\n- Auto-update README header (hourly) (9b7eb013)\n- hnx0xv4ximage: Qwen3.8, Qwen4 and LFM3 image encoders on V4.x models (41995857)\n- patch_llamacpp: hook V4 memory at the top of create_memory (14606962)\n- chore: refresh generated docs data and release summaries (e2ff7c8e)\n- Make two T1 timing tests reliable on slow CI runners (86efba2c)\n- chore: refresh generated docs data and release summaries (1064ab9d)\n- chore: refresh generated docs data and release summaries (1b1cb0c8)\n- chore: refresh generated docs data and release summaries (9bd5519c)\n- Licence: README and pyproject match LICENSE (HOS-2.0.1 / Apache-2.0 / HOSUP-1.1) (76b29f3e)\n- docs: show current licence (HOS-2.0.1 / Apache-2.0 / HOSUP-1.1) (e312aed5)\n- chore: update JSON stats (scheduled) (46463684)\n- chore: refresh generated docs data and release summaries (ed140269)\n- chore: refresh generated docs data and release summaries (dd418233)\n- Drop a redundant nosec in the toy-model script (4a384990)\n- chore: refresh generated docs data and release summaries (3df08f98)\n- Bump github/codeql-action/upload-sarif from 4.39.5 to"
+  },
   {
    "tag_name": "v0.73.2",
    "published_at": "2026-12-10T02:09:50Z",
@@ -2766,13 +2779,13 @@
   }
  ],
  "activity": {
-  "since": "2025-12-18",
-  "fetchedAt": "2026-12-18T11:24:26.030Z",
-  "commits": 4232,
-  "pullsOpened": 878,
-  "pullsMerged": 853,
+  "since": "2025-12-19",
+  "fetchedAt": "2026-12-19T10:49:23.749Z",
+  "commits": 4241,
+  "pullsOpened": 880,
+  "pullsMerged": 856,
   "issuesOpened": 21,
   "reviews": 1,
-  "reposCreated": 79
+  "reposCreated": 80
  }
 }

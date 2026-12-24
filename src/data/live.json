@@ -1,7 +1,7 @@
 {
- "generatedAt": "2026-12-23T12:23:39.976Z",
+ "generatedAt": "2026-12-24T12:33:48.292Z",
  "contributions": {
-  "total": 6016,
+  "total": 6030,
   "days": [
    {
     "date": "2025-12-21",
@@ -416,12 +416,12 @@
    {
     "date": "2026-03-13",
     "level": 1,
-    "count": 14
+    "count": 12
    },
    {
     "date": "2026-03-14",
     "level": 1,
-    "count": 15
+    "count": 14
    },
    {
     "date": "2026-03-15",
@@ -1840,14 +1840,19 @@
    },
    {
     "date": "2026-12-23",
-    "level": 0,
-    "count": 0
+    "level": 1,
+    "count": 7
+   },
+   {
+    "date": "2026-12-24",
+    "level": 1,
+    "count": 10
    }
   ]
  },
  "steam": {
   "name": "blazer",
-  "avatar": "https://avatars.fastly.steamstatic.com/15177e332701881a1d95d5153bab65f11ee82350_full.jpg",
+  "avatar": "https://avatars.akamai.steamstatic.com/15177e332701881a1d95d5153bab65f11ee82350_full.jpg",
   "level": 26,
   "counts": {
    "Badges": 15,
@@ -1864,12 +1869,19 @@
    "hours": 29,
    "url": "https://steamcommunity.com/app/319630"
   },
-  "fetchedAt": "2026-12-23T12:23:24.751Z"
+  "fetchedAt": "2026-12-24T12:33:32.577Z"
  },
  "youtube": {
   "channelId": "UC92jmFxND8iRU_t5I_ULbEQ",
   "name": "B1az3r",
   "videos": [
+   {
+    "id": "fvvDisx6C5A",
+    "title": "HIGHSABER trailer",
+    "published": "2026-12-24T09:21:27+00:00",
+    "thumb": "https://i.ytimg.com/vi/fvvDisx6C5A/hqdefault.jpg",
+    "url": "https://www.youtube.com/watch?v=fvvDisx6C5A"
+   },
    {
     "id": "OoWW-JC4ikQ",
     "title": "Your Best Nightmare | Undertail - Arcaea | BEYOND 10",
@@ -1967,13 +1979,6 @@
     "published": "2026-11-14T08:53:17+00:00",
     "thumb": "https://i.ytimg.com/vi/iJ1-xp63P7A/hqdefault.jpg",
     "url": "https://www.youtube.com/watch?v=iJ1-xp63P7A"
-   },
-   {
-    "id": "Syi2X5ZQHqI",
-    "title": "Justice --  Flower In A Hurricane",
-    "published": "2026-11-14T05:46:48+00:00",
-    "thumb": "https://i.ytimg.com/vi/Syi2X5ZQHqI/hqdefault.jpg",
-    "url": "https://www.youtube.com/watch?v=Syi2X5ZQHqI"
    }
   ]
  },
@@ -2764,13 +2769,13 @@
   }
  ],
  "activity": {
-  "since": "2025-12-23",
-  "fetchedAt": "2026-12-23T12:23:24.524Z",
-  "commits": 4330,
-  "pullsOpened": 888,
-  "pullsMerged": 864,
+  "since": "2025-12-24",
+  "fetchedAt": "2026-12-24T12:33:32.305Z",
+  "commits": 4335,
+  "pullsOpened": 896,
+  "pullsMerged": 870,
   "issuesOpened": 21,
   "reviews": 1,
-  "reposCreated": 82
+  "reposCreated": 83
  }
 }

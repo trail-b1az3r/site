@@ -1,7 +1,7 @@
 {
- "generatedAt": "2026-12-29T13:37:09.021Z",
+ "generatedAt": "2026-12-30T12:54:28.404Z",
  "contributions": {
-  "total": 6216,
+  "total": 6298,
   "days": [
    {
     "date": "2025-12-28",
@@ -436,7 +436,7 @@
    {
     "date": "2026-03-24",
     "level": 1,
-    "count": 3
+    "count": 2
    },
    {
     "date": "2026-03-25",
@@ -1821,7 +1821,7 @@
    {
     "date": "2026-12-26",
     "level": 2,
-    "count": 76
+    "count": 84
    },
    {
     "date": "2026-12-27",
@@ -1835,8 +1835,13 @@
    },
    {
     "date": "2026-12-29",
-    "level": 0,
-    "count": 0
+    "level": 1,
+    "count": 44
+   },
+   {
+    "date": "2026-12-30",
+    "level": 1,
+    "count": 31
    }
   ]
  },
@@ -1859,7 +1864,7 @@
    "hours": 29,
    "url": "https://steamcommunity.com/app/319630"
   },
-  "fetchedAt": "2026-12-29T13:36:53.851Z"
+  "fetchedAt": "2026-12-30T12:54:13.216Z"
  },
  "youtube": {
   "channelId": "UC92jmFxND8iRU_t5I_ULbEQ",
@@ -1973,6 +1978,14 @@
   ]
  },
  "releases": [
+  {
+   "tag_name": "v0.73.3.post1",
+   "published_at": "2026-12-30T03:40:12Z",
+   "html_url": "https://github.com/trail-b1az3r/HyperNix-pip/releases/tag/v0.73.3.post1",
+   "prerelease": false,
+   "draft": false,
+   "body": "## Changelog\n![PyPI - Downloads](https://img.shields.io/pypi/dm/hypernix)\n![PyPI - Version](https://img.shields.io/pypi/v/hypernix)\n\nCommits since the last stable release (`v0.73.3`):\n\n- Enforce forced limits on servers, and make a backup restore restore (6ed6de91)\n- 0.73.3.post1: the T1 security and bug fixes of 0.73.4.dev2, for 0.73.3 (49239fcb)\n\n### HyperLink\n\nThe attached `HyperLink-*.ipa` is the companion iPhone app —\nchat with the models on your own machine, over the LAN or a\ntailnet. It is **unsigned** unless this release was built with\nsigning secrets, so install it with AltStore, Sideloadly, or a\nfree Xcode profile. Verify it against `SHA256SUMS.ios`.\n\nNo IPA attached means the app build did not run this time; the\nPython package is unaffected.\n\nThe `HyperLink-*-macos-apple-silicon.dmg` and\n`HyperLink-*-macos-intel.dmg` are the same app for the Mac\n(Mac Catalyst). They are ad hoc signed, not notarised: open the\napp the first time with Control-click > Open. Verify them against\n`SHA256SUMS.macos`.\n\n"
+  },
   {
    "tag_name": "v0.73.3",
    "published_at": "2026-12-19T04:28:56Z",
@@ -2759,11 +2772,11 @@
   }
  ],
  "activity": {
-  "since": "2025-12-29",
-  "fetchedAt": "2026-12-29T13:36:53.581Z",
-  "commits": 4487,
-  "pullsOpened": 928,
-  "pullsMerged": 902,
+  "since": "2025-12-30",
+  "fetchedAt": "2026-12-30T12:54:12.902Z",
+  "commits": 4529,
+  "pullsOpened": 963,
+  "pullsMerged": 936,
   "issuesOpened": 22,
   "reviews": 1,
   "reposCreated": 85

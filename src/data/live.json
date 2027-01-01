@@ -1,7 +1,7 @@
 {
- "generatedAt": "2026-12-31T13:12:10.221Z",
+ "generatedAt": "2027-01-01T13:44:14.609Z",
  "contributions": {
-  "total": 6363,
+  "total": 6392,
   "days": [
    {
     "date": "2025-12-28",
@@ -1841,18 +1841,23 @@
    {
     "date": "2026-12-30",
     "level": 3,
-    "count": 76
+    "count": 77
    },
    {
     "date": "2026-12-31",
+    "level": 2,
+    "count": 38
+   },
+   {
+    "date": "2027-01-01",
     "level": 1,
-    "count": 18
+    "count": 8
    }
   ]
  },
  "steam": {
   "name": "blazer",
-  "avatar": "https://avatars.akamai.steamstatic.com/15177e332701881a1d95d5153bab65f11ee82350_full.jpg",
+  "avatar": "https://avatars.fastly.steamstatic.com/15177e332701881a1d95d5153bab65f11ee82350_full.jpg",
   "level": 26,
   "counts": {
    "Badges": 15,
@@ -1869,12 +1874,26 @@
    "hours": 29,
    "url": "https://steamcommunity.com/app/319630"
   },
-  "fetchedAt": "2026-12-31T13:11:55.035Z"
+  "fetchedAt": "2027-01-01T13:43:59.814Z"
  },
  "youtube": {
   "channelId": "UC92jmFxND8iRU_t5I_ULbEQ",
   "name": "B1az3r",
   "videos": [
+   {
+    "id": "ymLtHoLYt9w",
+    "title": "BeatSaber Fall at the same time ",
+    "published": "2026-12-31T23:56:49+00:00",
+    "thumb": "https://i.ytimg.com/vi/ymLtHoLYt9w/hqdefault.jpg",
+    "url": "https://www.youtube.com/watch?v=ymLtHoLYt9w"
+   },
+   {
+    "id": "gAIv9waaVzc",
+    "title": "#beatsaber Fall At The Same Time",
+    "published": "2026-12-31T23:56:01+00:00",
+    "thumb": "https://i.ytimg.com/vi/gAIv9waaVzc/hqdefault.jpg",
+    "url": "https://www.youtube.com/watch?v=gAIv9waaVzc"
+   },
    {
     "id": "qHAOBhIXQog",
     "title": "#highsaber PC trailer",
@@ -1965,20 +1984,6 @@
     "published": "2026-12-04T04:37:13+00:00",
     "thumb": "https://i.ytimg.com/vi/PS074Dbn10M/hqdefault.jpg",
     "url": "https://www.youtube.com/watch?v=PS074Dbn10M"
-   },
-   {
-    "id": "BMW3tnR2usk",
-    "title": "Rain #weather",
-    "published": "2026-11-30T02:43:29+00:00",
-    "thumb": "https://i.ytimg.com/vi/BMW3tnR2usk/hqdefault.jpg",
-    "url": "https://www.youtube.com/watch?v=BMW3tnR2usk"
-   },
-   {
-    "id": "vDmWSBCpYoM",
-    "title": "Mili | in hell we live: lament ￼",
-    "published": "2026-11-17T05:00:01+00:00",
-    "thumb": "https://i.ytimg.com/vi/vDmWSBCpYoM/hqdefault.jpg",
-    "url": "https://www.youtube.com/watch?v=vDmWSBCpYoM"
    }
   ]
  },
@@ -2777,11 +2782,11 @@
   }
  ],
  "activity": {
-  "since": "2025-12-31",
-  "fetchedAt": "2026-12-31T13:11:54.748Z",
-  "commits": 4567,
-  "pullsOpened": 987,
-  "pullsMerged": 960,
+  "since": "2026-01-01",
+  "fetchedAt": "2027-01-01T13:43:59.487Z",
+  "commits": 4582,
+  "pullsOpened": 999,
+  "pullsMerged": 973,
   "issuesOpened": 22,
   "reviews": 1,
   "reposCreated": 87
